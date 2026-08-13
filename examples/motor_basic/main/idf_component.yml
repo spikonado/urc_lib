@@ -1,0 +1,3 @@
+dependencies:
+  urc_lib:
+    path: ../../..

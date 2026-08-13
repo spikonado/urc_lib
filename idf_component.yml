@@ -1,0 +1,5 @@
+name: urc_lib
+description: ESP32-S3 driver for the Spikonado Universal Robot Controller
+url: https://github.com/spikonado/urc_lib
+dependencies:
+  idf: ">=5.5.0"

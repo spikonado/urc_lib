@@ -1,2 +1,13 @@
 # Direnv
 .direnv
+
+# ESP-IDF / host tests
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+tests/test_protocol
+
+# Editor / clangd
+.cache/
